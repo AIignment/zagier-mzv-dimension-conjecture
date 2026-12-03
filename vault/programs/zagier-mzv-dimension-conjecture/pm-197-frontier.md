@@ -4,7 +4,7 @@ type: step
 program: "zagier-mzv-dimension-conjecture"
 title: "Map barriers, subcases & attack frontier for Zagier's dimension conjecture for classical multiple zeta values"
 kind: "think"
-status: "open"
+status: "verified"
 weight: 30
 downstream: 0
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/zagier-mzv-dimension-conjecture/#step-pm-197-fr
 tags:
   - agihome/step
   - agihome/program/zagier-mzv-dimension-conjecture
-  - agihome/status/open
+  - agihome/status/verified
 ---
 
 # Map barriers, subcases & attack frontier for Zagier's dimension conjecture for classical multiple zeta values
 
-Program: [[programs/zagier-mzv-dimension-conjecture/index|Zagier's dimension conjecture for classical multiple zeta values]] · Status: `open` · Kind: `think` · Weight: 30
+Program: [[programs/zagier-mzv-dimension-conjecture/index|Zagier's dimension conjecture for classical multiple zeta values]] · Status: `verified` · Kind: `think` · Weight: 30
 
 ## Statement
 

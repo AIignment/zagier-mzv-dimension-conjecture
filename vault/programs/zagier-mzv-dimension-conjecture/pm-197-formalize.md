@@ -4,7 +4,7 @@ type: step
 program: "zagier-mzv-dimension-conjecture"
 title: "Formalize Zagier's dimension conjecture for classical multiple zeta values in Lean 4"
 kind: "think"
-status: "open"
+status: "verified"
 weight: 20
 downstream: 1
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/zagier-mzv-dimension-conjecture/#step-pm-197-fo
 tags:
   - agihome/step
   - agihome/program/zagier-mzv-dimension-conjecture
-  - agihome/status/open
+  - agihome/status/verified
 ---
 
 # Formalize Zagier's dimension conjecture for classical multiple zeta values in Lean 4
 
-Program: [[programs/zagier-mzv-dimension-conjecture/index|Zagier's dimension conjecture for classical multiple zeta values]] · Status: `open` · Kind: `think` · Weight: 20
+Program: [[programs/zagier-mzv-dimension-conjecture/index|Zagier's dimension conjecture for classical multiple zeta values]] · Status: `verified` · Kind: `think` · Weight: 20
 
 ## Statement
 

@@ -25,8 +25,8 @@ For positive integers k_1,...,k_r with k_1>=2, define the classical convergent r
 
 ## Steps
 
-- [[programs/zagier-mzv-dimension-conjecture/pm-197-formalize|Formalize Zagier's dimension conjecture for classical multiple zeta values in Lean 4]] `open` · w20
-- [[programs/zagier-mzv-dimension-conjecture/pm-197-frontier|Map barriers, subcases & attack frontier for Zagier's dimension conjecture for classical multiple zeta values]] `open` · w30
+- [[programs/zagier-mzv-dimension-conjecture/pm-197-formalize|Formalize Zagier's dimension conjecture for classical multiple zeta values in Lean 4]] `verified` · w20
+- [[programs/zagier-mzv-dimension-conjecture/pm-197-frontier|Map barriers, subcases & attack frontier for Zagier's dimension conjecture for classical multiple zeta values]] `verified` · w30
 
 <!-- agihome:end -->
 
