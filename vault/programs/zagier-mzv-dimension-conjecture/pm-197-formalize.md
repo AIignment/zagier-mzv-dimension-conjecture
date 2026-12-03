@@ -29,6 +29,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Zagier'
 ### Unlocks
 
 - [[programs/zagier-mzv-dimension-conjecture/pm-197-frontier|Map barriers, subcases & attack frontier for Zagier's dimension conjecture for classical multiple zeta values]]
+- [[programs/zagier-mzv-dimension-conjecture/frt_5e8a41b44767|Push the frontier: Zagier's dimension conjecture for classical multiple zeta values]]
 
 <!-- agihome:end -->
 

@@ -30,6 +30,10 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 
 - [[programs/zagier-mzv-dimension-conjecture/pm-197-formalize|Formalize Zagier's dimension conjecture for classical multiple zeta values in Lean 4]]
 
+### Unlocks
+
+- [[programs/zagier-mzv-dimension-conjecture/frt_5e8a41b44767|Push the frontier: Zagier's dimension conjecture for classical multiple zeta values]]
+
 <!-- agihome:end -->
 
 ## Notes
